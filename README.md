@@ -32,9 +32,20 @@ Every flagged change is turned into one sentence, for example:
 >
 > China · Construction equipment production: 2026Q3 came in 8.7% above expectation (87.2 vs. 80.2 index); growth turned positive (expected -6.9%, actual +1.3% YoY).
 
+## Real data example: US machinery output vs. a flat forecast
+
+I took the official US production index for agriculture, construction and mining machinery ([FRED IPG3331S](https://fred.stlouisfed.org/series/IPG3331S)) and ran a simple backtest. The baseline is a flat forecast made "as of 2025Q4", where output stays at the 2025Q4 level. The update is what actually happened in 2026.
+
+![Actual US machinery output vs. a flat forecast](docs/real_fred_chart.png)
+
+> 2 of 3 new data points differ meaningfully from expectations (2 above, 0 below).
+> US ag, construction & mining machinery output: 2026Q3 came in 5.9% above expectation (89.7 vs. 84.7 index); 2 periods in a row above plan.
+
+Output recovered steadily through 2026 instead of staying flat. The tool flags the miss once it passes the 4% threshold and marks it as a streak. Full output: [`examples/real_fred/`](examples/real_fred/) ([summary](examples/real_fred/summary.md) · Excel tracker · PowerPoint). At a company, the baseline would be the team's real forecast instead of a flat line.
+
 ## Outputs
 
-![Slides generated from the demo data](examples/real_fred/)
+![Slides generated from the demo data](docs/slides_preview.png)
 
 - **`market_pulse.xlsx`** has six sheets. *Summary* lists the ranked changes in plain sentences. *Actual vs expected* and *Revisions* hold every comparison, colour-coded with conditional formatting. *Charts* has native Excel line charts showing actual vs. earlier vs. updated expectation. *Data* is the full history from both snapshots. *Method* explains the definitions and thresholds.
 - **`market_pulse_summary.pptx`** has five slides: a KPI title slide, a ranked "what changed" table, charts for the two largest gaps, possible implications for the business, and the method.
