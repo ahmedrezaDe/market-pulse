@@ -34,7 +34,7 @@ Every flagged change is turned into one sentence, for example:
 
 ## Outputs
 
-![Slides generated from the demo data](docs/slides_preview.png)
+![Slides generated from the demo data](examples/real_fred/market_pulse_summary.pptx)
 
 - **`market_pulse.xlsx`** has six sheets. *Summary* lists the ranked changes in plain sentences. *Actual vs expected* and *Revisions* hold every comparison, colour-coded with conditional formatting. *Charts* has native Excel line charts showing actual vs. earlier vs. updated expectation. *Data* is the full history from both snapshots. *Method* explains the definitions and thresholds.
 - **`market_pulse_summary.pptx`** has five slides: a KPI title slide, a ranked "what changed" table, charts for the two largest gaps, possible implications for the business, and the method.
