@@ -1,0 +1,50 @@
+# Indicator settings for an off-highway / industrial hydraulics view of the market.
+# measure   = "level" (index, units, currency) -> threshold in %
+#           = "rate"  (growth in %)            -> threshold in percentage points
+# importance: weight used when ranking changes (1 = normal)
+
+[company]
+name = "Danfoss Power Solutions"
+
+[report]
+top_n = 8
+
+[defaults]
+measure = "level"
+threshold = 5.0
+importance = 1.0
+
+[[indicators]]
+name = "Agricultural tractor production"
+threshold = 5.0
+importance = 1.5
+implication = "Agriculture volumes drive near-term demand for pumps, motors and steering; a deeper or longer downturn affects the production plan and inventory levels."
+
+[[indicators]]
+name = "Construction equipment production"
+threshold = 5.0
+importance = 1.5
+implication = "Construction machine builds affect demand for work-function hydraulics and controls; regional differences can change where capacity is needed."
+
+[[indicators]]
+name = "Mining equipment orders"
+threshold = 7.0
+implication = "Large-machine demand supports higher-value hydraulic and electrified drivetrain content."
+
+[[indicators]]
+name = "Data center capex"
+threshold = 8.0
+implication = "Data center build-out drives demand for liquid-cooling couplings and fluid conveyance, which is a growth area outside the traditional off-highway cycle."
+
+[[indicators]]
+name = "Machinery production growth"
+measure = "rate"
+threshold = 1.5
+importance = 0.8
+implication = "A broad signal for industrial customers' activity and for the industrial (non-mobile) hydraulics business."
+
+[[indicators]]
+name = "US ag, construction & mining machinery output"
+threshold = 4.0
+importance = 1.5
+implication = "The official US production index for the machinery our customers build; a check on what OEMs say in their reports."

@@ -1,0 +1,123 @@
+indicator,region,period,value,unit,kind,source
+Agricultural tractor production,EU,2024Q1,96.9,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2024Q2,94.2,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2024Q3,91.3,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2024Q4,88.4,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2025Q1,85.4,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2025Q2,82.8,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2025Q3,80.7,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2025Q4,78.4,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2026Q1,76.4,index,actual,Synthetic demo data
+Agricultural tractor production,EU,2026Q2,77.3,index,expected,Synthetic demo data
+Agricultural tractor production,EU,2026Q3,78.2,index,expected,Synthetic demo data
+Agricultural tractor production,EU,2026Q4,79.2,index,expected,Synthetic demo data
+Agricultural tractor production,EU,2027Q1,80.1,index,expected,Synthetic demo data
+Agricultural tractor production,EU,2027Q2,81.1,index,expected,Synthetic demo data
+Agricultural tractor production,EU,2027Q3,82.1,index,expected,Synthetic demo data
+Agricultural tractor production,EU,2027Q4,83.1,index,expected,Synthetic demo data
+Agricultural tractor production,NA,2024Q1,96.8,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2024Q2,93.7,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2024Q3,91.1,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2024Q4,88.6,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2025Q1,86.5,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2025Q2,84.3,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2025Q3,82.4,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2025Q4,80.1,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2026Q1,78.2,index,actual,Synthetic demo data
+Agricultural tractor production,NA,2026Q2,78.2,index,expected,Synthetic demo data
+Agricultural tractor production,NA,2026Q3,78.2,index,expected,Synthetic demo data
+Agricultural tractor production,NA,2026Q4,78.2,index,expected,Synthetic demo data
+Agricultural tractor production,NA,2027Q1,78.2,index,expected,Synthetic demo data
+Agricultural tractor production,NA,2027Q2,78.2,index,expected,Synthetic demo data
+Agricultural tractor production,NA,2027Q3,78.2,index,expected,Synthetic demo data
+Agricultural tractor production,NA,2027Q4,78.2,index,expected,Synthetic demo data
+Construction equipment production,NA,2024Q1,99.5,index,actual,Synthetic demo data
+Construction equipment production,NA,2024Q2,99.0,index,actual,Synthetic demo data
+Construction equipment production,NA,2024Q3,98.9,index,actual,Synthetic demo data
+Construction equipment production,NA,2024Q4,98.6,index,actual,Synthetic demo data
+Construction equipment production,NA,2025Q1,98.0,index,actual,Synthetic demo data
+Construction equipment production,NA,2025Q2,97.2,index,actual,Synthetic demo data
+Construction equipment production,NA,2025Q3,96.6,index,actual,Synthetic demo data
+Construction equipment production,NA,2025Q4,96.7,index,actual,Synthetic demo data
+Construction equipment production,NA,2026Q1,96.0,index,actual,Synthetic demo data
+Construction equipment production,NA,2026Q2,96.8,index,expected,Synthetic demo data
+Construction equipment production,NA,2026Q3,97.5,index,expected,Synthetic demo data
+Construction equipment production,NA,2026Q4,98.3,index,expected,Synthetic demo data
+Construction equipment production,NA,2027Q1,99.1,index,expected,Synthetic demo data
+Construction equipment production,NA,2027Q2,99.9,index,expected,Synthetic demo data
+Construction equipment production,NA,2027Q3,100.7,index,expected,Synthetic demo data
+Construction equipment production,NA,2027Q4,101.5,index,expected,Synthetic demo data
+Construction equipment production,EU,2024Q1,99.0,index,actual,Synthetic demo data
+Construction equipment production,EU,2024Q2,97.6,index,actual,Synthetic demo data
+Construction equipment production,EU,2024Q3,96.9,index,actual,Synthetic demo data
+Construction equipment production,EU,2024Q4,95.9,index,actual,Synthetic demo data
+Construction equipment production,EU,2025Q1,94.3,index,actual,Synthetic demo data
+Construction equipment production,EU,2025Q2,93.7,index,actual,Synthetic demo data
+Construction equipment production,EU,2025Q3,93.0,index,actual,Synthetic demo data
+Construction equipment production,EU,2025Q4,92.5,index,actual,Synthetic demo data
+Construction equipment production,EU,2026Q1,92.1,index,actual,Synthetic demo data
+Construction equipment production,EU,2026Q2,91.7,index,expected,Synthetic demo data
+Construction equipment production,EU,2026Q3,91.4,index,expected,Synthetic demo data
+Construction equipment production,EU,2026Q4,91.0,index,expected,Synthetic demo data
+Construction equipment production,EU,2027Q1,90.6,index,expected,Synthetic demo data
+Construction equipment production,EU,2027Q2,90.3,index,expected,Synthetic demo data
+Construction equipment production,EU,2027Q3,89.9,index,expected,Synthetic demo data
+Construction equipment production,EU,2027Q4,89.6,index,expected,Synthetic demo data
+Construction equipment production,China,2024Q1,97.6,index,actual,Synthetic demo data
+Construction equipment production,China,2024Q2,95.5,index,actual,Synthetic demo data
+Construction equipment production,China,2024Q3,94.0,index,actual,Synthetic demo data
+Construction equipment production,China,2024Q4,91.4,index,actual,Synthetic demo data
+Construction equipment production,China,2025Q1,89.0,index,actual,Synthetic demo data
+Construction equipment production,China,2025Q2,87.3,index,actual,Synthetic demo data
+Construction equipment production,China,2025Q3,86.1,index,actual,Synthetic demo data
+Construction equipment production,China,2025Q4,84.6,index,actual,Synthetic demo data
+Construction equipment production,China,2026Q1,82.2,index,actual,Synthetic demo data
+Construction equipment production,China,2026Q2,81.2,index,expected,Synthetic demo data
+Construction equipment production,China,2026Q3,80.2,index,expected,Synthetic demo data
+Construction equipment production,China,2026Q4,79.3,index,expected,Synthetic demo data
+Construction equipment production,China,2027Q1,78.3,index,expected,Synthetic demo data
+Construction equipment production,China,2027Q2,77.4,index,expected,Synthetic demo data
+Construction equipment production,China,2027Q3,76.5,index,expected,Synthetic demo data
+Construction equipment production,China,2027Q4,75.5,index,expected,Synthetic demo data
+Mining equipment orders,Global,2024Q1,101.1,index,actual,Synthetic demo data
+Mining equipment orders,Global,2024Q2,102.3,index,actual,Synthetic demo data
+Mining equipment orders,Global,2024Q3,104.0,index,actual,Synthetic demo data
+Mining equipment orders,Global,2024Q4,105.3,index,actual,Synthetic demo data
+Mining equipment orders,Global,2025Q1,106.5,index,actual,Synthetic demo data
+Mining equipment orders,Global,2025Q2,107.8,index,actual,Synthetic demo data
+Mining equipment orders,Global,2025Q3,108.2,index,actual,Synthetic demo data
+Mining equipment orders,Global,2025Q4,109.9,index,actual,Synthetic demo data
+Mining equipment orders,Global,2026Q1,111.4,index,actual,Synthetic demo data
+Mining equipment orders,Global,2026Q2,113.1,index,expected,Synthetic demo data
+Mining equipment orders,Global,2026Q3,114.8,index,expected,Synthetic demo data
+Mining equipment orders,Global,2026Q4,116.5,index,expected,Synthetic demo data
+Mining equipment orders,Global,2027Q1,118.2,index,expected,Synthetic demo data
+Mining equipment orders,Global,2027Q2,120.0,index,expected,Synthetic demo data
+Mining equipment orders,Global,2027Q3,121.8,index,expected,Synthetic demo data
+Mining equipment orders,Global,2027Q4,123.6,index,expected,Synthetic demo data
+Data center capex,NA,2024Q1,46.8,USD bn,actual,Synthetic demo data
+Data center capex,NA,2024Q2,49.2,USD bn,actual,Synthetic demo data
+Data center capex,NA,2024Q3,51.5,USD bn,actual,Synthetic demo data
+Data center capex,NA,2024Q4,53.8,USD bn,actual,Synthetic demo data
+Data center capex,NA,2025Q1,56.3,USD bn,actual,Synthetic demo data
+Data center capex,NA,2025Q2,59.0,USD bn,actual,Synthetic demo data
+Data center capex,NA,2025Q3,61.7,USD bn,actual,Synthetic demo data
+Data center capex,NA,2025Q4,64.7,USD bn,actual,Synthetic demo data
+Data center capex,NA,2026Q1,67.5,USD bn,actual,Synthetic demo data
+Data center capex,NA,2026Q2,70.5,USD bn,expected,Synthetic demo data
+Data center capex,NA,2026Q3,73.7,USD bn,expected,Synthetic demo data
+Data center capex,NA,2026Q4,77.0,USD bn,expected,Synthetic demo data
+Data center capex,NA,2027Q1,80.5,USD bn,expected,Synthetic demo data
+Data center capex,NA,2027Q2,84.1,USD bn,expected,Synthetic demo data
+Data center capex,NA,2027Q3,87.9,USD bn,expected,Synthetic demo data
+Data center capex,NA,2027Q4,91.9,USD bn,expected,Synthetic demo data
+Machinery production growth,DE,2025Q1,-4.1,% YoY,actual,Synthetic demo data
+Machinery production growth,DE,2025Q2,-3.6,% YoY,actual,Synthetic demo data
+Machinery production growth,DE,2025Q3,-2.9,% YoY,actual,Synthetic demo data
+Machinery production growth,DE,2025Q4,-2.2,% YoY,actual,Synthetic demo data
+Machinery production growth,DE,2026Q1,-1.6,% YoY,actual,Synthetic demo data
+Machinery production growth,DE,2026Q2,-1.0,% YoY,expected,Synthetic demo data
+Machinery production growth,DE,2026Q3,-0.2,% YoY,expected,Synthetic demo data
+Machinery production growth,DE,2026Q4,0.6,% YoY,expected,Synthetic demo data
+Machinery production growth,DE,2027Q1,1.0,% YoY,expected,Synthetic demo data
+Machinery production growth,DE,2027Q2,1.4,% YoY,expected,Synthetic demo data
